@@ -1,0 +1,2 @@
+MAE mean±std: 4.185 ± 0.791
+RMSE mean±std: 5.997 ± 0.955
