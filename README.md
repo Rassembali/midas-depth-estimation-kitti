@@ -50,3 +50,4 @@ Evaluated on 50 validation images:
 - MiDaS predicts **relative depth** → we align to metric ground-truth using per-image scale + shift.
 - Metrics are reported in **meters** (KITTI depths divided by 256).
 - Model used: `DPT_Large` (best quality MiDaS variant).
+"# midas-depth-estimation-kitti" 
